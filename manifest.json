@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "SWEA Starter",
+  "description": "SWEA 문제 페이지에서 IntelliJ용 스타터 파일을 생성합니다.",
+  "version": "0.1.0",
+  "permissions": [],
+  "host_permissions": [
+    "https://swexpertacademy.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.swexpertacademy.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "styles.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
