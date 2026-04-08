@@ -1,8 +1,7 @@
 (function initSweaStarter() {
   const path = window.location.pathname;
   const isTargetPage =
-    path.includes("/main/solvingProblem/solvingProblem.do") ||
-    path.includes("/main/code/problem/problemDetail.do");
+    path.includes("/main/solvingProblem/solvingProblem.do")
   if (!isTargetPage) {
     return;
   }
