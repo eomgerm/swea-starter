@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "SWEA Starter",
-  "description": "SWEA 문제 페이지에서 IntelliJ용 스타터 파일을 생성합니다.",
+  "description": "Software Expert Academy(SWEA) 알고리즘 문제 풀이를 위한 템플릿 코드를 자동 생성합니다. 버튼 클릭만으로 프로젝트 생성 및 채점 파일을 알아서 만들어 줍니다.",
   "version": "0.1.0",
   "permissions": [],
   "host_permissions": [
@@ -13,6 +13,10 @@
         "*://*.swexpertacademy.com/*"
       ],
       "js": [
+        "parsers.js",
+        "builders.js",
+        "fileHandlers.js",
+        "ui.js",
         "content.js"
       ],
       "css": [
