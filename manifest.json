@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "SWEA Starter",
   "description": "Software Expert Academy(SWEA) 알고리즘 문제 풀이를 위한 템플릿 코드를 자동 생성합니다. 버튼 클릭만으로 프로젝트 생성 및 채점 파일을 알아서 만들어 줍니다.",
-  "version": "0.2.0",
+  "version": "1.0.0",
   "permissions": [],
   "host_permissions": [
     "https://swexpertacademy.com/*"
