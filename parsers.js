@@ -3,7 +3,7 @@
  */
 
 function extractProblemInfo() {
-  const titleNode = document.querySelector(".problem_title h3");
+  const titleNode = document.querySelector(".problem_title");
   const titleRaw = titleNode ? titleNode.textContent.trim() : document.title.trim();
   const number = extractProblemNumber(titleRaw);
 
